@@ -27,12 +27,12 @@
 - JavaScript
 - HTML
 - CSS
+- React js
 
 ### Tools & Technologies
 - Git
 - GitHub
 - VS Code
-- MySQL
 - Linux
 
 ### Libraries
@@ -88,9 +88,9 @@ Professional portfolio showcasing projects and skills.
 
 ## 📫 Connect With Me
 
-📧 Email: your-email@example.com
+📧 Email: sahoodeepak7711@gmail.com
 
-💼 LinkedIn: https://linkedin.com/in/your-profile
+💼 LinkedIn:www.linkedin.com/in/deepak-kumar-sahoo-b6687535b
 
 🌐 Portfolio: https://your-portfolio.com
 
